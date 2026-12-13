@@ -1,0 +1,317 @@
+[catalogs]
+searchPriorities = []
+sortOrders = []
+
+    [[catalogs.globalScopes]]
+    catalogIdentifier = 'tuna.effects'
+
+        [catalogs.globalScopes.scope]
+        kind = 'none'
+
+    [[catalogs.globalScopes]]
+    catalogIdentifier = 'tuna.emoji'
+
+        [catalogs.globalScopes.scope]
+        kind = 'none'
+
+[[comboMode.bindings]]
+key = 'z'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/Zen.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+key = 'd'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/DataGrip.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+key = 'e'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/Zed.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+key = 'h'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/Helium.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+key = 'i'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/IntelliJ IDEA.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+key = 'm'
+label = 'Messages'
+
+    [comboMode.bindings.destination]
+    type = 'group'
+
+        [[comboMode.bindings.destination.bindings]]
+        key = 's'
+
+            [comboMode.bindings.destination.bindings.destination]
+            type = 'command'
+
+                [comboMode.bindings.destination.bindings.destination.command]
+                actionIdentifier = 'tuna.common-actions/open'
+                behavior = 'run'
+                presentation = 'automatic'
+                subjectIdentifiers = [ 'tuna.applications//Applications/Slack.app' ]
+                type = 'savedCommand'
+
+        [[comboMode.bindings.destination.bindings]]
+        key = 't'
+
+            [comboMode.bindings.destination.bindings.destination]
+            type = 'command'
+
+                [comboMode.bindings.destination.bindings.destination.command]
+                actionIdentifier = 'tuna.common-actions/open'
+                behavior = 'run'
+                presentation = 'automatic'
+                subjectIdentifiers = [ 'tuna.applications//Applications/Microsoft Teams.app' ]
+                type = 'savedCommand'
+
+        [[comboMode.bindings.destination.bindings]]
+        key = 'm'
+
+            [comboMode.bindings.destination.bindings.destination]
+            type = 'command'
+
+                [comboMode.bindings.destination.bindings.destination.command]
+                actionIdentifier = 'tuna.common-actions/open'
+                behavior = 'run'
+                presentation = 'automatic'
+                subjectIdentifiers = [ 'tuna.applications//System/Applications/Messages.app' ]
+                type = 'savedCommand'
+
+[[comboMode.bindings]]
+key = 'o'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/Microsoft Outlook.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+key = 's'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/Spotify (old).app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+key = 'T'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/Microsoft Teams.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+key = 't'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/Ghostty.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+key = 'b'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/Bruno.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+key = 'n'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/FSNotes.app' ]
+        type = 'savedCommand'
+
+[hotkeys.app.comboMode]
+carbonKeyCode = 105
+carbonModifiers = 0
+
+[[hotkeys.custom]]
+id = '456E475E-38E1-47A5-9957-C2716DA8B267'
+
+    [hotkeys.custom.command]
+    actionIdentifier = 'tuna.common-actions/run'
+    behavior = 'run'
+    presentation = 'automatic'
+    subjectIdentifiers = [ 'tuna.color-tools/pick-color' ]
+    type = 'savedCommand'
+
+    [hotkeys.custom.shortcut]
+    carbonKeyCode = 35
+    carbonModifiers = 6912
+
+[[hotkeys.custom]]
+id = '6BE80528-CA12-4F9D-88D6-2F0661C6C407'
+
+    [hotkeys.custom.command]
+    actionIdentifier = 'tuna.common-actions/browse'
+    behavior = 'run'
+    presentation = 'automatic'
+    subjectIdentifiers = [ 'tuna.clipboard/clipboard.history.root' ]
+    type = 'savedCommand'
+
+    [hotkeys.custom.shortcut]
+    carbonKeyCode = 9
+    carbonModifiers = 6912
+
+[[hotkeys.custom]]
+id = 'D2A7C0AD-44E2-46FB-9234-D525F98D2D1E'
+
+    [hotkeys.custom.command]
+    actionIdentifier = 'tuna.common-actions/run'
+    behavior = 'run'
+    presentation = 'automatic'
+    subjectIdentifiers = [ 'tuna.system-tasks/Sleep' ]
+    type = 'savedCommand'
+
+    [hotkeys.custom.shortcut]
+    carbonKeyCode = 1
+    carbonModifiers = 6912
+
+[settings]
+activationDoublePressTrigger = 'leftCommand'
+appPresentationMode = 'never'
+backspaceBehavior = 'deleteCharacters'
+comboModeCheatsheetBehavior = 'never'
+comboModeCheatsheetDelayMS = 3000
+comboModeCheatsheetExpandGroups = true
+comboModeCheatsheetShowDetails = false
+comboModeDoublePressTrigger = 'rightCommand'
+comboModeModifierTrigger = 'rightCommand'
+comboModeThemeStyle = 'breadcrumb'
+comboModeTriggerType = 'disabled'
+holdToExecuteEnabled = true
+mainWindowAnimationsEnabled = false
+physicalHyperKeyQuickPressBehavior = 'togglesCapsLock'
+physicalHyperKeySource = 'rightOption'
+resultListNavigationBindings = 'vimStyle'
+screenPreference = 'primary'
+shelfAutoCloseWhenTasksComplete = true
+shortcutDisplayUsesHyperSymbol = false
+spacebarBehavior = 'switchToTextMode'
+textModeDoublePressTrigger = 'leftOption'
+themeIdentifier = 'com.brnbw.tuna.themes.nuggets'
+
+[[smartLinks.entries]]
+enabled = true
+name = 'DuckDuckGo'
+requiresInput = true
+template = 'https://duckduckgo.com/?q={{input}}'
+
+[[smartLinks.entries]]
+enabled = true
+name = 'GIF'
+requiresInput = true
+template = 'https://giphy.com/search/{{input}}'
+
+[[smartLinks.entries]]
+enabled = true
+name = 'YouTube'
+requiresInput = true
+template = 'https://www.youtube.com/results?search_query={{input}}'
+
+[[catalogSettings]]
+catalogIdentifier = 'com.brnbw.tuna.plugins.emoji'
+
+    [catalogSettings.values]
+    EmojiSkinTone = 'default'
+
+[[catalogSettings]]
+catalogIdentifier = 'com.brnbw.tuna.themes.default'
+
+    [catalogSettings.values]
+    ThemeTint = 'system'
+
+[[catalogSettings]]
+catalogIdentifier = 'com.brnbw.tuna.themes.nuggets'
+
+    [catalogSettings.values]
+    ThemeTint = 'system'
+
+[[catalogSettings]]
+catalogIdentifier = 'tuna.prompts'
+
+    [catalogSettings.values]
+    Provider = 'disabled'
+    'Provider.openai.Model' = 'gpt-4.1-mini'

@@ -13,6 +13,9 @@ export VISUAL="zed"
 export JBOSS_HOME="$HOME/Dev/jboss/jboss-eap-7.3"
 export EAP_7_HOME="$HOME/Dev/jboss/jboss-eap-7.3"
 
+export DOCKER_HOST="unix://${HOME}/.colima/default/docker.sock"
+export TESTCONTAINERS_DOCKER_SOCKET_OVERRIDE=/var/run/docker.sock
+
 # --- History ---
 HISTFILE="$HOME/.zsh_history"
 HISTSIZE=100000
@@ -80,10 +83,12 @@ alias cat="bat --paging=never"
 alias mci="mvn clean install"
 alias mq="mvn quarkus:dev"
 alias y="yazi"
-alias lg="lazygit"
+alias lzg="lazygit"
+alias lzd="lazydocker"
 alias ls='eza --icons -F -H --group-directories-first'
 alias ll='ls -alF'
 alias tree='eza --tree --icons'
+alias oc='opencode'
 
 
 # Git aliases

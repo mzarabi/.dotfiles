@@ -4,6 +4,15 @@
 stages: []
 appKeyAssignments:
   e: {app: /Applications/Zed.app, launchIfNotRunning: true, whenAlreadyFocusedAction: FollowGlobal}
+  t: {app: /Applications/Ghostty.app, launchIfNotRunning: true, whenAlreadyFocusedAction: FollowGlobal}
+  n: {app: /Applications/FSNotes.app, launchIfNotRunning: true, whenAlreadyFocusedAction: FollowGlobal}
+  f: {app: /System/Library/CoreServices/Finder.app, launchIfNotRunning: true, whenAlreadyFocusedAction: FollowGlobal}
+  s: {app: /Applications/Safari.app, launchIfNotRunning: true, whenAlreadyFocusedAction: FollowGlobal}
+  h: {app: /Applications/Helium.app, launchIfNotRunning: true, whenAlreadyFocusedAction: FollowGlobal}
+  d: {app: /Applications/DataGrip.app, launchIfNotRunning: true, whenAlreadyFocusedAction: FollowGlobal}
+  b: {app: /Applications/Zen.app, launchIfNotRunning: true, whenAlreadyFocusedAction: Hide}
+  o: {app: /Applications/Microsoft Outlook.app, launchIfNotRunning: true, whenAlreadyFocusedAction: FollowGlobal}
+  c: {app: /Applications/IntelliJ IDEA.app, launchIfNotRunning: true, whenAlreadyFocusedAction: FollowGlobal}
 windowKeyAssignments: {}
 ignoredApps:
 - com.1password.safari
@@ -36,15 +45,16 @@ appSwitcher:
   appSwitcherOSDDelay: 700
   appSwitcherFeatures: [runningApps]
   switcherScreenPlacement: {position: bottomRight, offsetX: 0, offsetY: 0}
-  osdSize: {width: 400, height: 400}
-  actionKeys: {hideKey: minus, actionKey: equal, exposeKey: section, enableHideAndActionKeys: true}
-  hideOnlyFocusedAppOnMinus: true
+  osdSize: {width: 450, height: 600}
+  actionKeys: {hideKey: minus, actionKey: equal, exposeKey: period, enableHideAndActionKeys: true}
+  hideOnlyFocusedAppOnMinus: false
   appSort: name
   appSortReverse: false
 windowSwitcher:
-  showWindowSwitcher: false
+  showWindowSwitcher: true
   windowSwitcherOSDDelay: 0
   windowSwitcherAppearance: comfortable
+  windowKeyMode: mixed
   osdLook:
     density: comfortable
     backgroundStyle:
@@ -59,7 +69,8 @@ windowSwitcher:
     iconStyle: native
     fontStyle: rounded
     focusStyle: bar
-  windowSwitcherFeatures: [lastWindow, windows, windowActions]
+    rowSeparationStyle: filled
+  windowSwitcherFeatures: [lastWindow, windows]
   windowSwitcherDimFocused: false
   windowSwitcherPlacement: {mirrorAppSwitcher: true}
   osdSize: {width: 400, height: 300}
@@ -74,13 +85,44 @@ stageSwitcher:
   stageSwitcherPlacement: {mirrorAppSwitcher: true}
 tabCycle:
   enableTabCycle: true
-  tabCycleScope: auto
-  tabCycleSearchScope: auto
+  tabCycleScope: sameApp
+  tabCycleSearchScope: sameApp
   tabCycleInclude: [minimized, hidden]
   tabCycleFocusOnKeyUp: true
   hijackCommandTab: false
-  windowCycleKey: rightBracket
-  enableWindowCycleKey: true
+  stickyAppSwitcher: false
+  stickyAppSwitcherScope: rcmdOnly
+  windowCycleKey: section
+  enableWindowCycleKey: false
   hijackWindowCycleHotkey: false
 spaces: {spaceMode: single, createMissingSpaces: true, osdOnActiveSpaceOnly: false, enableInstantSpaceSwitching: true}
-general: {whenAlreadyFocusedAction: CycleWindows, focusBehaviour: allWindows, focusOnKeyUp: false, fuzzySearch: true, showMenubarAppsInSearch: true, hidePerAppSettings: false}
+general:
+  whenAlreadyFocusedAction: DoNothing
+  focusBehaviour: allWindows
+  focusBehaviourSingle: allWindows
+  focusBehaviourMulti: sameSpaceWindow
+  focusOnKeyUp: true
+  activationMode: onRelease
+  searchMatchMode: anchored
+  searchOptionalPrefixes:
+  - google
+  - microsoft
+  - adobe
+  - apple
+  - amazon
+  - affinity
+  - jetbrains
+  - nvidia
+  - parallels
+  - elgato
+  - logitech
+  - synology
+  - wondershare
+  - the
+  - 4k
+  - 8k
+  - 3d
+  showMenubarAppsInSearch: true
+  enableStickySpaceSearch: true
+  hidePerAppSettings: false
+overrideUserDefaults: false

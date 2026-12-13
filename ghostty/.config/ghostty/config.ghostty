@@ -1,31 +1,22 @@
-### APPEARANCE ###
+### GENERAL ###
+auto-update-channel = tip
 
-# Theme
-theme = Catppuccin Mocha
 
+### THEME ###
+theme = Ayu
 macos-titlebar-style = tabs
 window-padding-x = 8
 window-padding-y = 4
 window-decoration = true
-background-opacity = 0.90
+background-opacity = 0.9
 background-opacity-cells = true
 background-blur-radius = 10
 macos-window-buttons = hidden
 
 
 ### FONT ###
-font-family = Monaspace Argon
+font-family = Ioskeley Mono Term
 font-size = 14
-
-
-### KEYBINDS ###
-keybind = option+shift+h=goto_split:left
-keybind = option+shift+j=goto_split:bottom
-keybind = option+shift+k=goto_split:up
-keybind = option+shift+l=goto_split:right
-keybind = option+shift+m=toggle_split_zoom
-#keybind = global:super+§=toggle_quick_terminal
-keybind = ctrl+space=text:\x00
 
 
 ### EXTRAS ###
@@ -35,16 +26,7 @@ window-save-state = never
 maximize = true
 
 
-### QUICK TERMINAL ###
-quick-terminal-size = 50%
-quick-terminal-animation-duration = 0
-
 # Word navigation
 keybind = opt+arrow_left=text:\x1bb
 keybind = opt+arrow_right=text:\x1bf
 keybind = opt+backspace=text:\x17
-
-# Line navigation
-keybind = cmd+arrow_left=csi:H
-keybind = cmd+arrow_right=csi:F
-keybind = cmd+backspace=text:\x15

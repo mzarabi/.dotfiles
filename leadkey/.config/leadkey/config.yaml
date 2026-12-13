@@ -1,0 +1,36 @@
+# LeadKey config. Edited from LeadKey Settings › Keys, but hand edits work too
+# and reload automatically. Each item has a one-character `key` and exactly one of
+# `app`, `url`, `command`, `folder` or `group`; `label` and `icon` are optional.
+# Saving from Settings rewrites this file without comments. If it had any, the
+# previous version is kept next to it as a .bak file.
+- key: "t"
+  app: /Applications/Rex.app
+- key: "f"
+  app: /System/Library/CoreServices/Finder.app
+- key: "z"
+  app: /Applications/Zen.app
+- key: "e"
+  app: /Applications/Zed.app
+- key: "i"
+  app: /Applications/IntelliJ IDEA.app
+- key: "d"
+  app: /Applications/DataGrip.app
+- key: "m"
+  label: Messages
+  group:
+  - key: "m"
+    app: /System/Applications/Messages.app
+  - key: "t"
+    app: /Applications/Microsoft Teams.app
+  - key: "s"
+    app: /Applications/Slack.app
+- key: "s"
+  app: /Applications/Spotify (old).app
+- key: "h"
+  app: /Applications/Helium.app
+- key: "b"
+  app: /Applications/Bruno.app
+- key: "o"
+  app: /Applications/Microsoft Outlook.app
+- key: "n"
+  app: /Applications/Bear.app

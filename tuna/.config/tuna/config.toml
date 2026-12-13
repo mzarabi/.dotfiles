@@ -1,410 +1,200 @@
-schemaVersion = 1
+[catalogs]
+searchPriorities = []
+sortOrders = []
 
-[actionPreferences]
-objectOverrides = []
-version = 2
+    [[catalogs.globalScopes]]
+    catalogIdentifier = 'tuna.effects'
 
-    [[actionPreferences.typeRankings]]
-    typeID = 'com.tuna.type.application'
+        [catalogs.globalScopes.scope]
+        kind = 'none'
 
-        [[actionPreferences.typeRankings.actions]]
-        actionKey = 'Open'
-        catalogIdentifier = 'TunaCore.CommonActionsCatalog'
+    [[catalogs.globalScopes]]
+    catalogIdentifier = 'tuna.emoji'
 
-        [[actionPreferences.typeRankings.actions]]
-        actionKey = 'Quit'
-        catalogIdentifier = 'TunaCore.CommonActionsCatalog'
+        [catalogs.globalScopes.scope]
+        kind = 'none'
 
-        [[actionPreferences.typeRankings.actions]]
-        actionKey = 'Kill'
-        catalogIdentifier = 'TunaCore.CommonActionsCatalog'
+    [[catalogs.globalScopes]]
+    catalogIdentifier = 'tuna.window-management'
 
-        [[actionPreferences.typeRankings.actions]]
-        actionKey = 'Toggle Application'
-        catalogIdentifier = 'TunaCore.CommonActionsCatalog'
-
-        [[actionPreferences.typeRankings.actions]]
-        actionKey = 'Activate'
-        catalogIdentifier = 'TunaCore.CommonActionsCatalog'
-
-        [[actionPreferences.typeRankings.actions]]
-        actionKey = 'Reveal'
-        catalogIdentifier = 'TunaCore.CommonActionsCatalog'
-
-[catalogConfiguration]
-customFolders = []
-customItems = []
-scriptsDirectories = []
-
-    [[catalogConfiguration.folderDepthOverrides]]
-    catalogIdentifier = 'TunaCore.UserFoldersCatalog'
-    depthRawValue = 4
-
-    [[catalogConfiguration.folderDepthOverrides]]
-    catalogIdentifier = 'TunaSystem.PreferencePanesCatalog'
-    depthRawValue = 1
-
-[[catalogs.globalScopes]]
-catalogIdentifier = 'Tuna.EffectsCatalog'
-mode = 'none'
-selectedItemKeys = []
-
-[[catalogs.globalScopes]]
-catalogIdentifier = 'TunaEmoji.EmojiCatalog'
-mode = 'some'
-selectedItemKeys = [
-    'almost equal to',
-    'angle',
-    'approximately equal to',
-    'arrow pointing rightwards then curving downwards',
-    'arrow pointing rightwards then curving upwards',
-    'ballot box',
-    'ballot box with check',
-    'ballot box with x',
-    'ballot x',
-    'beamed eighth notes',
-    'beamed sixteenth notes',
-    'because',
-    'bitcoin sign',
-    'black centre white star',
-    'black diamond',
-    'black down pointing triangle',
-    'black four pointed star',
-    'black left pointing triangle',
-    'black right pointing triangle',
-    'black star',
-    'black telephone',
-    'black up pointing triangle',
-    'bullet',
-    'bullseye',
-    'cent sign',
-    'circled plus',
-    'circled times',
-    'circled white star',
-    'clockwise open circle arrow',
-    'contour integral',
-    'copyright sign',
-    'counterclockwise open circle arrow',
-    'cube root',
-    'currency sign',
-    'degree celsius',
-    'degree fahrenheit',
-    'degree sign',
-    'double dagger',
-    'double integral',
-    'double low 9 quotation mark',
-    'double prime',
-    'downwards arrow',
-    'downwards double arrow',
-    'downwards harpoon with barb rightwards',
-    'eighth note',
-    'element of',
-    'empty set',
-    'euro sign',
-    'fisheye',
-    'five eighths',
-    'fourth root',
-    'greater than or equal to',
-    'heavy eight teardrop spoked propeller asterisk',
-    'heavy outlined black star',
-    'hryvnia sign',
-    'identical to',
-    'increment',
-    'indian rupee sign',
-    'integral',
-    'interrobang',
-    'intersection',
-    'left double angle quote',
-    'left double quotation mark',
-    'left half black circle',
-    'left hook arrow',
-    'left right double arrow',
-    'left single angle quote',
-    'left single quotation mark',
-    'leftwards arrow',
-    'leftwards double arrow',
-    'leftwards harpoon with barb downwards',
-    'leftwards harpoon with barb upwards',
-    'leftwards two headed arrow',
-    'less than or equal to',
-    'logical and',
-    'logical or',
-    'lower right pencil',
-    'micro sign',
-    'music flat sign',
-    'music natural sign',
-    'music sharp sign',
-    'n ary product',
-    'n ary summation',
-    'nabla',
-    'north east arrow',
-    'north west arrow',
-    'not an element of',
-    'not equal to',
-    'not sign',
-    'numero sign',
-    'ohm sign',
-    'one eighth',
-    'one half',
-    'one quarter',
-    'one third',
-    'open centre black star',
-    'outlined black star',
-    'parallel to',
-    'partial differential',
-    'per mille sign',
-    'per ten thousand sign',
-    'pilcrow sign',
-    'pinwheel star',
-    'plus minus sign',
-    'pound sign',
-    'prime',
-    'proportional to',
-    'quarter note',
-    'reference mark',
-    'registered sign',
-    'right double angle quote',
-    'right double quotation mark',
-    'right half black circle',
-    'right hook arrow',
-    'right single angle quote',
-    'right single quotation mark',
-    'rightwards arrow',
-    'rightwards double arrow',
-    'rightwards harpoon with barb downwards',
-    'rightwards harpoon with barb upwards',
-    'rightwards two headed arrow',
-    'ruble sign',
-    'section sign',
-    'service mark',
-    'seven eighths',
-    'shadowed white star',
-    'single high reversed 9 quotation mark',
-    'sound recording copyright',
-    'south east arrow',
-    'south west arrow',
-    'square root',
-    'stress outlined white star',
-    'subscript equals',
-    'subscript minus',
-    'subscript plus',
-    'subset of',
-    'subset of or equal to',
-    'superscript eight',
-    'superscript five',
-    'superscript four',
-    'superscript nine',
-    'superscript one',
-    'superscript seven',
-    'superscript six',
-    'superscript three',
-    'superscript two',
-    'superscript zero',
-    'superset of',
-    'superset of or equal to',
-    'telephone location sign',
-    'therefore',
-    'three eighths',
-    'three quarters',
-    'trade mark sign',
-    'triangular bullet',
-    'triple prime',
-    'turkish lira sign',
-    'two thirds',
-    'union',
-    'up down double arrow',
-    'up tack',
-    'upwards arrow',
-    'upwards double arrow',
-    'upwards harpoon with barb rightwards',
-    'white bullet',
-    'white down pointing triangle',
-    'white four pointed star',
-    'white left pointing triangle',
-    'white right pointing triangle',
-    'white star',
-    'white up pointing triangle',
-    'won sign',
-    'yen sign'
-]
-
-[[catalogs.globalScopes]]
-catalogIdentifier = 'TunaMessages.MessagesActionsCatalog'
-mode = 'all'
-selectedItemKeys = [ 'Call', 'Compose Message', "Message Item\u2026", "Message To\u2026", 'Open in Messages' ]
-
-[[catalogs.globalScopes]]
-catalogIdentifier = 'TunaReminders.RemindersCatalog'
-mode = 'all'
-selectedItemKeys = []
-
-[[catalogs.globalScopes]]
-catalogIdentifier = 'TunaSystem.ColorToolsCatalog'
-mode = 'some'
-selectedItemKeys = [ 'Pick Color' ]
-
-[[catalogs.globalScopes]]
-catalogIdentifier = 'TunaSystem.PreferencePanesCatalog'
-mode = 'none'
-selectedItemKeys = []
-
-[[catalogs.sortOrders]]
-catalogIdentifier = 'Tuna.Internal.ClipboardProxyCatalog'
-sortOrder = 'capturedAt.desc'
-
-[[comboMode.bindings]]
-iconPath = 'bolt'
-key = 'a'
-label = 'Action'
-
-    [[comboMode.bindings.children]]
-    key = 'h'
-    url = 'tuna://run/TunaSystem.WindowManagementCatalog.Hide%20All%20Windows/TunaCore.CommonActionsCatalog.Run'
-
-    [[comboMode.bindings.children]]
-    key = 'm'
-    url = 'tuna://run/TunaSystem.WindowManagementCatalog.Hide%20All%20Except%20Frontmost/TunaCore.CommonActionsCatalog.Run'
-
-    [[comboMode.bindings.children]]
-    key = 'p'
-    url = 'tuna://run/TunaSystem.ColorToolsCatalog.Pick%20Color/TunaCore.CommonActionsCatalog.Run'
-
-    [[comboMode.bindings.children]]
-    key = 's'
-    url = 'tuna://run/TunaAutomation.SystemTasksCatalog.Sleep/TunaCore.CommonActionsCatalog.Run'
-
-    [[comboMode.bindings.children]]
-    key = 'v'
-    url = 'tuna://run/Tuna.Internal.ClipboardProxyCatalog.Clipboard%20History/TunaCore.CommonActionsCatalog.Browse'
-
-[[comboMode.bindings]]
-iconPath = 'network'
-key = 'b'
-label = 'Browser'
-
-    [[comboMode.bindings.children]]
-    key = 'h'
-    url = 'tuna://run/TunaCore.ApplicationsCatalog.Helium/TunaCore.CommonActionsCatalog.Open'
-
-    [[comboMode.bindings.children]]
-    key = 's'
-    url = 'tuna://run/TunaCore.ApplicationsCatalog.Safari/TunaCore.CommonActionsCatalog.Open'
-
-[[comboMode.bindings]]
-iconPath = 'camera'
-key = 'c'
-label = 'Capture'
-
-    [[comboMode.bindings.children]]
-    key = 'a'
-    url = 'tuna://run/TunaCleanShot.CleanShotCommandsCatalog.Capture%20Area/TunaCore.CommonActionsCatalog.Run'
-
-    [[comboMode.bindings.children]]
-    key = 'f'
-    url = 'tuna://run/TunaCleanShot.CleanShotCommandsCatalog.Capture%20Full%20Screen/TunaCore.CommonActionsCatalog.Run'
-
-    [[comboMode.bindings.children]]
-    key = 't'
-    url = 'tuna://run/TunaCleanShot.CleanShotCommandsCatalog.Capture%20Text%20(OCR)/TunaCore.CommonActionsCatalog.Run'
-
-    [[comboMode.bindings.children]]
-    key = 'v'
-    url = 'tuna://run/TunaCleanShot.CleanShotCommandsCatalog.Record%20Screen/TunaCore.CommonActionsCatalog.Run'
-
-    [[comboMode.bindings.children]]
-    key = 'w'
-    url = 'tuna://run/TunaCleanShot.CleanShotCommandsCatalog.Capture%20Window/TunaCore.CommonActionsCatalog.Run'
-
-[[comboMode.bindings]]
-key = 'd'
-url = 'tuna://run/TunaCore.ApplicationsCatalog.DataGrip/Open'
-
-[[comboMode.bindings]]
-key = 'e'
-url = 'tuna://run/TunaCore.ApplicationsCatalog.Zed/Open'
-
-[[comboMode.bindings]]
-key = 'f'
-url = 'tuna://run/path.%252FSystem%252FLibrary%252FCoreServices%252FFinder.app/Open'
-
-[[comboMode.bindings]]
-key = 'i'
-url = 'tuna://run/path.%252FApplications%252FIntelliJ%2520IDEA.app/Open'
-
-[[comboMode.bindings]]
-iconPath = 'message'
-key = 'm'
-label = 'Message'
-
-    [[comboMode.bindings.children]]
-    key = 'm'
-    url = 'tuna://run/path.%252FSystem%252FApplications%252FMessages.app/Open'
-
-    [[comboMode.bindings.children]]
-    key = 'o'
-    url = 'tuna://run/path.%252FApplications%252FMicrosoft%2520Outlook.app/Open'
-
-    [[comboMode.bindings.children]]
-    key = 's'
-    url = 'tuna://run/path.%252FApplications%252FSlack.app/Open'
-
-    [[comboMode.bindings.children]]
-    key = 't'
-    url = 'tuna://run/path.%252FApplications%252FMicrosoft%2520Teams.app/Open'
-
-[[comboMode.bindings]]
-key = 'n'
-url = 'tuna://run/TunaCore.ApplicationsCatalog.Obsidian/TunaCore.CommonActionsCatalog.Open'
-
-[[comboMode.bindings]]
-key = 'o'
-url = 'tuna://run/TunaCore.ApplicationsCatalog.OpenCode/TunaCore.CommonActionsCatalog.Open'
-
-[[comboMode.bindings]]
-iconPath = 'person.2'
-key = 'q'
-label = 'Quit Work'
-
-    [[comboMode.bindings.children]]
-    key = 'a'
-    url = 'tuna://run/TunaCore.ApplicationsCatalog.Microsoft%20Teams/TunaCore.CommonActionsCatalog.Quit'
-
-    [[comboMode.bindings.children]]
-    key = 'o'
-    url = 'tuna://run/TunaCore.ApplicationsCatalog.Microsoft%20Outlook/TunaCore.CommonActionsCatalog.Quit'
-
-    [[comboMode.bindings.children]]
-    key = 's'
-    url = 'tuna://run/TunaCore.ApplicationsCatalog.Slack/TunaCore.CommonActionsCatalog.Quit'
-
-[[comboMode.bindings]]
-key = 's'
-url = 'tuna://run/TunaCore.ApplicationsCatalog.Spotify/Open'
-
-[[comboMode.bindings]]
-key = 't'
-url = 'tuna://run/TunaCore.ApplicationsCatalog.Ghostty/Open'
-
-[[comboMode.bindings]]
-iconPath = 'person.2'
-key = 'w'
-label = 'Start Work'
-
-    [[comboMode.bindings.children]]
-    key = 'a'
-    url = 'tuna://run/TunaCore.ApplicationsCatalog.Microsoft%20Teams/Open'
-
-    [[comboMode.bindings.children]]
-    key = 'o'
-    url = 'tuna://run/TunaCore.ApplicationsCatalog.Microsoft%20Outlook/Open'
-
-    [[comboMode.bindings.children]]
-    key = 's'
-    url = 'tuna://run/TunaCore.ApplicationsCatalog.Slack/Open'
+        [catalogs.globalScopes.scope]
+        kind = 'none'
 
 [[comboMode.bindings]]
 key = 'z'
-url = 'tuna://run/path.%252FApplications%252FZen.app/Open'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/Zen.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+key = 'd'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/DataGrip.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+key = 'e'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/Zed.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+key = 'h'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/Helium.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+key = 'i'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/IntelliJ IDEA.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+key = 'm'
+label = 'Messages'
+
+    [comboMode.bindings.destination]
+    type = 'group'
+
+        [[comboMode.bindings.destination.bindings]]
+        key = 's'
+
+            [comboMode.bindings.destination.bindings.destination]
+            type = 'command'
+
+                [comboMode.bindings.destination.bindings.destination.command]
+                actionIdentifier = 'tuna.common-actions/open'
+                behavior = 'run'
+                presentation = 'automatic'
+                subjectIdentifiers = [ 'tuna.applications//Applications/Slack.app' ]
+                type = 'savedCommand'
+
+        [[comboMode.bindings.destination.bindings]]
+        key = 't'
+
+            [comboMode.bindings.destination.bindings.destination]
+            type = 'command'
+
+                [comboMode.bindings.destination.bindings.destination.command]
+                actionIdentifier = 'tuna.common-actions/open'
+                behavior = 'run'
+                presentation = 'automatic'
+                subjectIdentifiers = [ 'tuna.applications//Applications/Microsoft Teams.app' ]
+                type = 'savedCommand'
+
+        [[comboMode.bindings.destination.bindings]]
+        key = 'm'
+
+            [comboMode.bindings.destination.bindings.destination]
+            type = 'command'
+
+                [comboMode.bindings.destination.bindings.destination.command]
+                actionIdentifier = 'tuna.common-actions/open'
+                behavior = 'run'
+                presentation = 'automatic'
+                subjectIdentifiers = [ 'tuna.applications//System/Applications/Messages.app' ]
+                type = 'savedCommand'
+
+[[comboMode.bindings]]
+key = 'o'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/Microsoft Outlook.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+key = 's'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/Spotify (old).app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+key = 't'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/Ghostty.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+key = 'b'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/Bruno.app' ]
+        type = 'savedCommand'
+
+[[comboMode.bindings]]
+key = 'n'
+
+    [comboMode.bindings.destination]
+    type = 'command'
+
+        [comboMode.bindings.destination.command]
+        actionIdentifier = 'tuna.common-actions/open'
+        behavior = 'run'
+        presentation = 'automatic'
+        subjectIdentifiers = [ 'tuna.applications//Applications/Obsidian.app' ]
+        type = 'savedCommand'
 
 [hotkeys.app.activate]
 carbonKeyCode = 49
@@ -415,68 +205,105 @@ carbonKeyCode = 105
 carbonModifiers = 0
 
 [[hotkeys.custom]]
-id = '08B9CE21-0AB9-45BF-9A7F-1F7A6BC45D1A'
-presentation = 'auto'
+id = '1A640F61-395D-41D0-86C3-00C566C8256C'
 
     [hotkeys.custom.command]
-    actionIdentifier = 'TunaCore.CommonActionsCatalog.Run'
-    subjectIdentifier = 'TunaSystem.WindowManagementCatalog.Hide All Windows'
+    actionIdentifier = 'tuna.common-actions/run'
+    behavior = 'run'
+    presentation = 'automatic'
+    subjectIdentifiers = [ 'tuna.window-management/hide-all-windows' ]
+    type = 'savedCommand'
 
     [hotkeys.custom.shortcut]
     carbonKeyCode = 4
     carbonModifiers = 6912
 
 [[hotkeys.custom]]
-id = '1964FCBB-6177-4667-A430-605AD3E8DAED'
-presentation = 'auto'
+id = '1F4881B4-2D4E-47A4-B4E6-01AE5D445663'
 
     [hotkeys.custom.command]
-    actionIdentifier = 'TunaCore.CommonActionsCatalog.Browse'
-    subjectIdentifier = 'Tuna.Internal.ClipboardProxyCatalog.Clipboard History'
+    actionIdentifier = 'tuna.common-actions/browse'
+    behavior = 'run'
+    presentation = 'automatic'
+    subjectIdentifiers = [ 'tuna.clipboard/clipboard.history.root' ]
+    type = 'savedCommand'
 
     [hotkeys.custom.shortcut]
     carbonKeyCode = 9
-    carbonModifiers = 6912
+    carbonModifiers = 6400
 
 [[hotkeys.custom]]
-id = '27548D8F-072C-473E-A42A-CAA08031BD86'
-presentation = 'auto'
+id = '27238159-6F82-4A0E-AA3B-A6CC9A051FB4'
 
     [hotkeys.custom.command]
-    actionIdentifier = 'TunaCore.CommonActionsCatalog.Run'
-    subjectIdentifier = 'TunaSystem.ColorToolsCatalog.Pick Color'
+    actionIdentifier = 'tuna.common-actions/run'
+    behavior = 'run'
+    presentation = 'automatic'
+    subjectIdentifiers = [ 'tuna.system-tasks/lock-screen' ]
+    type = 'savedCommand'
 
     [hotkeys.custom.shortcut]
-    carbonKeyCode = 35
+    carbonKeyCode = 37
     carbonModifiers = 6912
 
 [[hotkeys.custom]]
-id = '28238220-4CA4-474F-8CCB-583C8FECCABF'
-presentation = 'auto'
+id = 'C690C2A0-D46A-4A41-BCF8-49C941E4BE7B'
 
     [hotkeys.custom.command]
-    actionIdentifier = 'TunaCore.CommonActionsCatalog.Run'
-    subjectIdentifier = 'TunaAutomation.SystemTasksCatalog.Sleep'
+    actionIdentifier = 'tuna.common-actions/run'
+    behavior = 'run'
+    presentation = 'automatic'
+    subjectIdentifiers = [ 'tuna.system-tasks/sleep' ]
+    type = 'savedCommand'
 
     [hotkeys.custom.shortcut]
     carbonKeyCode = 1
     carbonModifiers = 6912
 
+[[hotkeys.custom]]
+id = 'CACA97A3-CC25-4ADC-9E17-37D33CF990AC'
+
+    [hotkeys.custom.command]
+    actionIdentifier = 'tuna.common-actions/run'
+    behavior = 'run'
+    presentation = 'automatic'
+    subjectIdentifiers = [ 'tuna.color-tools/pick-color' ]
+    type = 'savedCommand'
+
+    [hotkeys.custom.shortcut]
+    carbonKeyCode = 35
+    carbonModifiers = 6400
+
+[[hotkeys.custom]]
+id = 'F080F921-58AF-471C-9352-5E00BCDF92DA'
+
+    [hotkeys.custom.command]
+    actionIdentifier = 'tuna.common-actions/search'
+    behavior = 'run'
+    presentation = 'automatic'
+    subjectIdentifiers = [ 'giphy/giphy' ]
+    type = 'savedCommand'
+
+    [hotkeys.custom.shortcut]
+    carbonKeyCode = 5
+    carbonModifiers = 6400
+
 [settings]
-activationDoublePressTrigger = 'leftCommand'
+activationDoublePressTrigger = 'leftControl'
 appPresentationMode = 'never'
-catalogPeriodicRescanIntervalMinutes = 60
+browseBackspaceBehavior = 'clearSearch'
 comboModeCheatsheetBehavior = 'never'
 comboModeCheatsheetDelayMS = 3000
+comboModeCheatsheetExpandGroups = true
 comboModeCheatsheetShowDetails = false
 comboModeDoublePressTrigger = 'rightCommand'
-comboModeModifierConfiguration = 'optionGroupControlSticky'
-comboModeModifierTrigger = 'rightOption'
+comboModeModifierTrigger = 'rightCommand'
 comboModeThemeStyle = 'breadcrumb'
-comboModeTriggerType = 'disabled'
-mainWindowAnimationsEnabled = false
+comboModeTriggerType = 'modifier'
+holdToExecuteEnabled = true
+includeShiftInHyperKey = false
 physicalHyperKeyQuickPressBehavior = 'togglesCapsLock'
-physicalHyperKeySource = 'capsLock'
+physicalHyperKeySource = 'rightOption'
 resultListNavigationBindings = 'vimStyle'
 screenPreference = 'primary'
 shelfAutoCloseWhenTasksComplete = true
@@ -503,34 +330,16 @@ requiresInput = true
 template = 'https://www.youtube.com/results?search_query={{input}}'
 
 [[catalogSettings]]
-catalogIdentifier = 'TunaCore.TextActionsCatalog'
-
-    [catalogSettings.values]
-    TextActionsFileExtension = 'txt'
-
-[[catalogSettings]]
-catalogIdentifier = 'TunaEmoji.EmojiCatalog'
-
-    [catalogSettings.values]
-    EmojiSkinTone = 'default'
-
-[[catalogSettings]]
-catalogIdentifier = 'TunaPrompts.AIPromptCatalog'
-
-    [catalogSettings.values]
-    Provider = 'apple'
-
-[[catalogSettings]]
-catalogIdentifier = 'TunaSystem.WindowManagementCatalog'
-
-    [catalogSettings.values]
-    Cycling = 'sizes'
-
-[[catalogSettings]]
 catalogIdentifier = 'com.brnbw.tuna.plugins.emoji'
 
     [catalogSettings.values]
     EmojiSkinTone = 'default'
+
+[[catalogSettings]]
+catalogIdentifier = 'com.brnbw.tuna.themes.alcor'
+
+    [catalogSettings.values]
+    ClearGlass = 'true'
 
 [[catalogSettings]]
 catalogIdentifier = 'com.brnbw.tuna.themes.default'
@@ -543,3 +352,16 @@ catalogIdentifier = 'com.brnbw.tuna.themes.nuggets'
 
     [catalogSettings.values]
     ThemeTint = 'system'
+
+[[catalogSettings]]
+catalogIdentifier = 'tuna.prompts'
+
+    [catalogSettings.values]
+    Provider = 'disabled'
+    'Provider.openai.Model' = 'gpt-4.1-mini'
+
+[[catalogSettings]]
+catalogIdentifier = 'tuna.window-management'
+
+    [catalogSettings.values]
+    Cycling = 'sizes'
